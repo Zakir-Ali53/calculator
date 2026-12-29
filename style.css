@@ -1,0 +1,258 @@
+
+ /* Basic Setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: #eef2f7;
+}
+
+/* Main Section */
+.main {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Calculator Box */
+.box {
+    width: 100%;
+    max-width: 390px;
+    padding: 28px;
+    background: #ffffff;
+    border-radius: 24px;
+    box-shadow: 0 15px 45px rgba(30, 50, 80, 0.10);
+    border: 1px solid #e5eaf1;
+}
+
+/* Header */
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.top h2 {
+    color: #17243a;
+    font-size: 25px;
+    margin-bottom: 7px;
+}
+
+.top p {
+    color: #8995a7;
+    font-size: 13px;
+}
+
+.icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #eaf2ff;
+    color: #2563eb;
+    border-radius: 14px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/* Mode Buttons */
+.mode {
+    display: flex;
+    gap: 8px;
+    padding: 5px;
+    background: #f1f4f8;
+    border-radius: 12px;
+    margin-bottom: 22px;
+}
+
+.mode button {
+    width: 50%;
+    padding: 12px;
+    border: none;
+    background: transparent;
+    color: #778397;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.mode button.active {
+    background: #ffffff;
+    color: #2563eb;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+}
+
+/* Display Screen */
+.screen {
+    min-height: 125px;
+    padding: 18px;
+    margin-bottom: 20px;
+    background: #f5f8fc;
+    border: 1px solid #e9eef5;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    text-align: right;
+    overflow: hidden;
+}
+
+.screen-title {
+    color: #98a4b5;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.history {
+    min-height: 20px;
+    color: #98a4b5;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.result {
+    color: #17243a;
+    font-size: 38px;
+    font-weight: bold;
+    margin-top: 5px;
+    overflow-wrap: anywhere;
+}
+
+/* Calculator Buttons */
+.keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.keys button {
+    min-height: 58px;
+    border: none;
+    border-radius: 13px;
+    background: #f1f4f8;
+    color: #26364c;
+    font-size: 19px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.keys button:hover {
+    background: #e3eaf3;
+    transform: translateY(-2px);
+}
+
+.keys button:active {
+    transform: scale(0.95);
+}
+
+/* Special Buttons */
+.keys .special {
+    background: #eaf2ff;
+    color: #2563eb;
+}
+
+/* Operator Buttons */
+.keys .op {
+    background: #e4efff;
+    color: #2563eb;
+    font-size: 23px;
+}
+
+.keys .op:hover {
+    background: #d3e4ff;
+}
+
+/* Scientific Buttons */
+.keys .fun {
+    background: #edf7fb;
+    color: #087eaa;
+    font-size: 15px;
+}
+
+.keys .fun:hover {
+    background: #d9f0fa;
+}
+
+/* Equal Button */
+.keys .equal {
+    background: #2563eb;
+    color: white;
+    font-size: 25px;
+}
+
+.keys .equal:hover {
+    background: #1d4ed8;
+}
+
+/* Scientific Mode */
+.science {
+    display: none;
+}
+
+.science .equal {
+    grid-column: span 4;
+}
+
+/* Footer */
+.bottom {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 22px;
+    padding-top: 15px;
+    border-top: 1px solid #edf0f5;
+    color: #a0aaba;
+    font-size: 11px;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+
+    .main {
+        padding: 12px;
+    }
+
+    .box {
+        padding: 20px;
+        border-radius: 20px;
+    }
+
+    .top h2 {
+        font-size: 23px;
+    }
+
+    .keys {
+        gap: 8px;
+    }
+
+    .keys button {
+        min-height: 53px;
+        font-size: 17px;
+    }
+
+    .keys .fun {
+        font-size: 14px;
+    }
+
+    .result {
+        font-size: 32px;
+    }
+
+    .bottom {
+        font-size: 10px;
+    }
+
+}
